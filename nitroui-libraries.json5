@@ -219,7 +219,7 @@
     android: true,
   },
   {
-    githubUrl: 'https://github.com/EricPKerr/nitro-geolocation/tree/main/packages/nitro-geolocation',
+    githubUrl: 'https://github.com/EricPKerr/nitro-geolocation',
     ios: true,
     android: true,
   },
