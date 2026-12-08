@@ -315,4 +315,10 @@
     ios: true,
     android: true,
   },
+  {
+    githubUrl: 'https://github.com/JaydeepAgravat/nitro-ui-notifications/tree/main/package',
+    npmPkg: 'nitro-ui-notifications',
+    ios: true,
+    android: true,
+  },
 ]
