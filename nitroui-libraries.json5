@@ -310,4 +310,9 @@
     ios: true,
     android: true,
   },
+  {
+    githubUrl: 'https://github.com/Aris-ngoy/nitroui-libraries/tree/main/packages/nitro-ui-background-downloader',
+    ios: true,
+    android: true,
+  },
 ]
